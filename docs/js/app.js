@@ -615,6 +615,10 @@
         t.tabIndex = on ? 0 : -1;
         document.getElementById(t.getAttribute('data-tab')).hidden = !on;
       });
+      // Hors calendrier : titre seulement, sans phrase ni décompte.
+      var only = id !== 'calendrier';
+      document.body.classList.toggle('tab-only', only);
+      if (only && scroll) { root.scrollTo(0, 0); return; }
       if (scroll) {
         var panel = document.getElementById(id);
         if (panel && panel.getBoundingClientRect().top < 0) panel.scrollIntoView({ block: 'start' });

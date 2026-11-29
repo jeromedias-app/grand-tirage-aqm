@@ -918,3 +918,7 @@ html.lite .s3 .fut-wrap { filter: drop-shadow(0 0 16px rgba(230,192,106,.4)); }
 
 /* ===== FUT : dernière seconde figée ===== */
 .freeze .fut-card, .freeze .fut-card *, .freeze .fut-shine, .freeze .fut-star, .freeze .f-halo { animation-play-state: paused !important; }
+
+/* ===== Onglets Historique / Classement / Équipe : sans bandeau ni décompte ===== */
+body.tab-only .hero-sub, body.tab-only #status { display: none; }
+body.tab-only .hero { padding-bottom: 6px; }
